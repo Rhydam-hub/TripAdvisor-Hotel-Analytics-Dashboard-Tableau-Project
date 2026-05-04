@@ -107,7 +107,7 @@ This dashboard helps stakeholders:
 ---
 
 ## **Dashbaord Preview**
-![Dashboard Preview](Tripadvisor Dashboard preview.png)
+(Tripadvisor Dashboard preview.png)
 
 
 
