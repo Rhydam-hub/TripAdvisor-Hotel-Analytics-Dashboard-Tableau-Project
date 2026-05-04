@@ -91,6 +91,7 @@ This dashboard helps stakeholders:
 
 - **Tableau dashboard file**
 - **Dashboard screenshot**
+- **Review Dataset** 
   
 ---
 
@@ -105,7 +106,8 @@ This dashboard helps stakeholders:
 
 ---
 
-## **Preview**
+## **Dashbaord Preview**
+![Dashboard Preview](Tripadvisor Dashboard preview.png)
 
 
 
