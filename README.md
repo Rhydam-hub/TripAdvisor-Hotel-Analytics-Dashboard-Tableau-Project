@@ -107,16 +107,6 @@ This dashboard helps stakeholders:
 ---
 
 ## **Dashbaord Preview**
-
-
-
-
----
-
-## **Connect With Me**
-
-If you'd like to discuss **data analytics, Tableau dashboards, Excel, SQL, or business intelligence**, feel free to connect with me on **LinkedIn**.
-
----
+![Tripadvisor Dashboard](Dashboard-Preview.png)
 
 #Tableau #DataAnalytics #BusinessIntelligence #Dashboard #DataVisualization #HospitalityAnalytics #PortfolioProject
